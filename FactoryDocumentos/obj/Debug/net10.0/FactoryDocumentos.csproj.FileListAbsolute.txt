@@ -1,0 +1,14 @@
+C:\Users\tiago\Documents\TDE_PPS\FactoryDocumentos\bin\Debug\net10.0\FactoryDocumentos.exe
+C:\Users\tiago\Documents\TDE_PPS\FactoryDocumentos\bin\Debug\net10.0\FactoryDocumentos.deps.json
+C:\Users\tiago\Documents\TDE_PPS\FactoryDocumentos\bin\Debug\net10.0\FactoryDocumentos.runtimeconfig.json
+C:\Users\tiago\Documents\TDE_PPS\FactoryDocumentos\bin\Debug\net10.0\FactoryDocumentos.dll
+C:\Users\tiago\Documents\TDE_PPS\FactoryDocumentos\bin\Debug\net10.0\FactoryDocumentos.pdb
+C:\Users\tiago\Documents\TDE_PPS\FactoryDocumentos\obj\Debug\net10.0\FactoryDocumentos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tiago\Documents\TDE_PPS\FactoryDocumentos\obj\Debug\net10.0\FactoryDocumentos.AssemblyInfoInputs.cache
+C:\Users\tiago\Documents\TDE_PPS\FactoryDocumentos\obj\Debug\net10.0\FactoryDocumentos.AssemblyInfo.cs
+C:\Users\tiago\Documents\TDE_PPS\FactoryDocumentos\obj\Debug\net10.0\FactoryDocumentos.csproj.CoreCompileInputs.cache
+C:\Users\tiago\Documents\TDE_PPS\FactoryDocumentos\obj\Debug\net10.0\FactoryDocumentos.dll
+C:\Users\tiago\Documents\TDE_PPS\FactoryDocumentos\obj\Debug\net10.0\refint\FactoryDocumentos.dll
+C:\Users\tiago\Documents\TDE_PPS\FactoryDocumentos\obj\Debug\net10.0\FactoryDocumentos.pdb
+C:\Users\tiago\Documents\TDE_PPS\FactoryDocumentos\obj\Debug\net10.0\FactoryDocumentos.genruntimeconfig.cache
+C:\Users\tiago\Documents\TDE_PPS\FactoryDocumentos\obj\Debug\net10.0\ref\FactoryDocumentos.dll
